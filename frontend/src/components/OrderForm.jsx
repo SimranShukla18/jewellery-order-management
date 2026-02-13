@@ -188,7 +188,7 @@ const OrderForm = () => {
                 name="whatsappNumber"
                 value={formData.whatsappNumber}
                 onChange={handleChange}
-                placeholder="9565026518"
+                placeholder="Enter your WhatsApp no."
                 disabled={loading}
               />
             </div>
